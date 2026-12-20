@@ -11,7 +11,7 @@
 </div>
 
 **🏢 Owner:** MUPPURI CHAMBER & PALLA VENKATA NAGA ADITHYA  
-**👨‍💻 Developer:** MUPPURI VENKATA SURESH
+**👨‍💻 Developer:** MOHAMMED FAHEEM MADHIA
 
 ---
 
@@ -250,7 +250,7 @@ data = platform.search_databases(smiles)
 ## 📜 License & Copyright
 
 **Copyright © 2026 MUPPURI CHAMBER & PALLA VENKATA NAGA ADITHYA**  
-**Developed by: MUPPURI VENKATA SURESH**
+**Developed by: MOHAMMED FAHEEM MADHIA**
 
 All rights reserved. This software and associated documentation files (the "Software") are proprietary and confidential.
 
@@ -289,7 +289,7 @@ We welcome contributions from the community! Here's how you can help:
 ## 📞 Contact & Support
 
 ### 👨‍💻 Developer Contact
-- **Name:** MUPPURI VENKATA SURESH
+- **Name:** MOHAMMED FAHEEM MADHIA
 - **Role:** Lead Developer & Platform Architect
 - **Email:** [Your Email]
 - **LinkedIn:** [Your LinkedIn Profile]
@@ -341,7 +341,7 @@ If this platform helps you in your career or research, please consider giving it
 
 <div align="center">
 
-**Made with ❤️ by MUPPURI VENKATA SURESH**  
+**Made with ❤️ by MOHAMMED FAHEEM MADHIA**
 **Owned by MUPPURI CHAMBER & PALLA VENKATA NAGA ADITHYA**
 
 *Advancing drug discovery through computational intelligence*

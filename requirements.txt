@@ -1,7 +1,7 @@
 # NexGen MediCore AI - Python Dependencies
 # ==================================================
 # Owner: MUPPURI CHAMBER & PALLA VENKATA NAGA ADITHYA
-# Developer: MUPPURI VENKATA SURESH
+# Developer: MOHAMMED FAHEEM MADHIA
 # Platform: Next-Generation Drug Discovery Platform
 # ==================================================
 
@@ -102,7 +102,7 @@ streamlit==1.56.0
 # 
 # Contact Information:
 # ===================
-# Developer: MUPPURI VENKATA SURESH
+# Developer: MOHAMMED FAHEEM MADHIA
 # Owner: MUPPURI CHAMBER & PALLA VENKATA NAGA ADITHYA
 # Platform: NexGen MediCore AI
 # Copyright © 2026 All Rights Reserved

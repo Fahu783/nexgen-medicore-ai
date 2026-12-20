@@ -5,7 +5,7 @@ Next 300 Years Advanced Technology Platform
 
 🏢 OWNERSHIP & DEVELOPMENT CREDITS:
    Owner: MUPPURI CHAMBER & PALLA VENKATA NAGA ADITHYA
-   Developer: MUPPURI VENKATA SURESH
+   Developer: MOHAMMED FAHEEM MADHIA
    
 🔬 PLATFORM CAPABILITIES:
 - Computational drug synthesis mechanism analysis (NO PHYSICAL EQUIPMENT REQUIRED)
@@ -24,7 +24,7 @@ equipment, chemicals, or reagents are required. All synthesis mechanisms
 are simulated using advanced algorithms and machine learning models.
 
 Copyright © 2026 MUPPURI CHAMBER & PALLA VENKATA NAGA ADITHYA
-Developed by: MUPPURI VENKATA SURESH
+Developed by: MOHAMMED FAHEEM MADHIA
 All rights reserved.
 """
 
@@ -660,7 +660,7 @@ class NexGenMediCoreAI:
                 <div class="login-container">
                     <div class="logo">MediCore AI</div>
                     <div style="text-align: center; margin-bottom: 1rem; font-size: 0.8rem; color: #888;">
-                        Developed by: <strong>MUPPURI VENKATA SURESH</strong><br>
+                        Developed by: <strong>MOHAMMED FAHEEM MADHIA</strong><br>
                         Owner: <strong>MUPPURI CHAMBER & PALLA VENKATA NAGA ADITHYA</strong>
                     </div>
                     <div id="message"></div>
@@ -883,7 +883,7 @@ class NexGenMediCoreAI:
                 <div class="header">
                     <div class="logo">🚀 MediCore AI</div>
                     <div style="font-size: 0.8rem; color: #888;">
-                        by MUPPURI VENKATA SURESH
+                        by MOHAMMED FAHEEM MADHIA
                     </div>
                     <div class="user-info">
                         <span>Welcome, ''' + current_user.username + '''</span>

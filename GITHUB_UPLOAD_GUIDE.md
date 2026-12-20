@@ -1,7 +1,7 @@
 # 📚 COMPLETE GITHUB UPLOAD GUIDE
 ## How to Upload Your NexGen MediCore AI Platform to GitHub
 
-**Developer:** MUPPURI VENKATA SURESH  
+**Developer:** MOHAMMED FAHEEM MADHIA  
 **Owner:** MUPPURI CHAMBER & PALLA VENKATA NAGA ADITHYA
 
 ---
@@ -44,7 +44,7 @@ sudo yum install git
 ### **STEP 3: CONFIGURE GIT WITH YOUR DETAILS**
 ```bash
 # Open terminal/command prompt
-git config --global user.name "MUPPURI VENKATA SURESH"
+git config --global user.name "MOHAMMED FAHEEM MADHIA"
 git config --global user.email "your-email@domain.com"
 
 # Verify configuration
@@ -103,7 +103,7 @@ nexgen-medicore-ai/
 ## Next-Generation Drug Discovery Platform
 
 **Owner:** MUPPURI CHAMBER & PALLA VENKATA NAGA ADITHYA  
-**Developer:** MUPPURI VENKATA SURESH
+**Developer:** MOHAMMED FAHEEM MADHIA
 
 ### 🔬 Revolutionary Computational Drug Discovery Platform
 
@@ -163,13 +163,13 @@ This platform performs **100% computational analysis**:
 
 #### 📜 License
 Copyright © 2026 MUPPURI CHAMBER & PALLA VENKATA NAGA ADITHYA  
-Developed by: MUPPURI VENKATA SURESH
+Developed by: MOHAMMED FAHEEM MADHIA
 
 #### 🤝 Contributing
 We welcome contributions! Please read our contributing guidelines.
 
 #### 📞 Contact
-- Developer: MUPPURI VENKATA SURESH
+- Developer: MOHAMMED FAHEEM MADHIA
 - Email: your-email@domain.com
 - LinkedIn: your-linkedin-profile
 ```
@@ -178,7 +178,7 @@ We welcome contributions! Please read our contributing guidelines.
 ```txt
 # NexGen MediCore AI - Dependencies
 # Owner: MUPPURI CHAMBER & PALLA VENKATA NAGA ADITHYA
-# Developer: MUPPURI VENKATA SURESH
+# Developer: MOHAMMED FAHEEM MADHIA
 
 # Core Framework
 flask==3.1.3
@@ -361,7 +361,7 @@ git commit -m "🚀 Initial commit: NexGen MediCore AI Platform
 - Added AI-powered drug discovery models
 - Included global deployment architecture
 
-Developer: MUPPURI VENKATA SURESH
+Developer: MOHAMMED FAHEEM MADHIA
 Owner: MUPPURI CHAMBER & PALLA VENKATA NAGA ADITHYA"
 ```
 
@@ -401,7 +401,7 @@ git push -u origin main
    ```markdown
    ## 🎉 First Release: Revolutionary Drug Discovery Platform
    
-   **Developer:** MUPPURI VENKATA SURESH  
+   **Developer:** MOHAMMED FAHEEM MADHIA  
    **Owner:** MUPPURI CHAMBER & PALLA VENKATA NAGA ADITHYA
    
    ### 🚀 Major Features
